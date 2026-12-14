@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="data:," />
+    <title>Murmur Pill</title>
+  </head>
+  <body class="notch-host">
+    <div id="pill" class="notch pill" data-state="listening">
+      <div class="notch-clip">
+        <div id="inner" class="notch-inner pill-inner">
+          <canvas id="wave" width="120" height="36" aria-hidden="true"></canvas>
+          <div class="pill-icon" id="icon"></div>
+          <div class="pill-text"><span id="label">Listening</span><small id="detail"></small></div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/pill.ts"></script>
+  </body>
+</html>

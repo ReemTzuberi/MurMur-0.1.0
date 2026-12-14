@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="data:," />
+    <title>Murmur Assistant</title>
+  </head>
+  <body class="notch-host">
+    <section id="hud" class="notch hud out" data-state="idle" aria-live="polite">
+      <div class="notch-clip">
+        <div id="inner" class="notch-inner hud-inner">
+          <div class="ring-wrap"><canvas id="ring" width="200" height="200" aria-hidden="true"></canvas></div>
+          <div class="hud-text">
+            <div class="hud-top"><b id="name">Jarvis</b><span id="state">Listening</span></div>
+            <p id="heard" class="heard"></p>
+            <p id="reply" class="reply"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <script type="module" src="/src/hud.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,20 @@
+node_modules
+dist
+src-tauri/target
+src-tauri/gen
+
+# build output and local files (not source code)
+Murmur-Setup.exe
+*.zip
+build.log
+build-result.txt
+.murmur-build-request
+e2e/node_modules
+e2e/test-results
+e2e/playwright-report
+*.log
+.env
+.env.*
+
+# planning notes about the app Murmur was modelled on (keep private)
+replica/

@@ -1,0 +1,53 @@
+[package]
+name = "murmur"
+version = "0.1.0"
+description = "Voice dictation and voice commands, fully on your device"
+license = "MIT"
+edition = "2021"
+rust-version = "1.80"
+
+[lib]
+name = "murmur_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["tray-icon", "image-png", "devtools"] }
+tauri-plugin-global-shortcut = "2"
+tauri-plugin-single-instance = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+cpal = "0.15"
+whisper-rs = "0.14"
+arboard = "3"
+enigo = "0.3"
+regex = "1"
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls", "stream", "json"] }
+futures-util = "0.3"
+tokio = { version = "1", features = ["fs", "io-util", "time"] }
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+base64 = "0.22"
+sysinfo = "0.40"
+dns-lookup = "2"
+tiny_http = { version = "0.12", features = ["ssl-rustls"] }
+rcgen = { version = "0.13", default-features = false, features = ["ring", "pem"] }
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.59", features = ["Win32_Foundation", "Win32_UI_WindowsAndMessaging", "Win32_Graphics_Gdi", "Win32_UI_Input_KeyboardAndMouse", "Win32_System_SystemInformation"] }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = true
+
+# whisper.cpp is slow in debug builds; keep dependencies optimized in dev too.
+[profile.dev.package."*"]
+opt-level = 3
+
+# Local copy of the Whisper bindings crate that always uses its shipped bindings.
+# See vendor/whisper-rs-sys/build.rs.
+[patch.crates-io]
+whisper-rs-sys = { path = "../vendor/whisper-rs-sys" }

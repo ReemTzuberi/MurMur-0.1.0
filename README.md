@@ -87,3 +87,11 @@ Tests: `cargo test --lib` inside `src-tauri`.
 
 Version 0.1.0, in active development.
 
+
+## Contributing and license
+
+Bug reports, ideas and pull requests are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md).
+
+Murmur is open source under the [MIT license](LICENSE).
+
+Credits: [whisper.cpp](https://github.com/ggerganov/whisper.cpp) and [whisper-rs](https://github.com/tazz4843/whisper-rs) (speech), [Human](https://github.com/vladmandic/human) (hand and face models), [three.js](https://threejs.org), [Tauri](https://tauri.app), NASA EOSDIS GIBS (satellite imagery) and iFixit (teardown guides, fetched live).

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="data:," />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Murmur · Holo Globe VR</title>
+  </head>
+  <body>
+    <canvas id="scene" aria-label="Holo Globe"></canvas>
+    <main class="gate" id="gate">
+      <div class="brand"><i></i>MURMUR <span>// HOLO GLOBE</span></div>
+      <h1>Hold the world in your hands.</h1>
+      <p class="lead">A live satellite Earth with planes, earthquakes, volcanoes, fires and storms. Grab it, spin it, pinch a country for its news.</p>
+      <label for="code">Code shown in Murmur on your PC</label>
+      <div class="row"><input id="code" maxlength="6" autocomplete="off" spellcheck="false" placeholder="K7P2QX" /><button id="connect">CONNECT</button></div>
+      <p id="status" class="status" role="status"></p>
+      <button id="enter" class="enter" disabled>ENTER VR</button>
+      <ul class="how">
+        <li><b>Pinch the globe</b> and move your hand to spin it.</li>
+        <li><b>Pinch with both hands</b> and pull apart to make it bigger.</li>
+        <li><b>Poke it</b> with your finger to pick a country or a marker.</li>
+        <li><b>Pinch a row</b> on the left panel to switch a layer on or off.</li>
+        <li>Controllers work too: point and pull the trigger.</li>
+      </ul>
+    </main>
+    <script type="module" src="/src/vr.ts"></script>
+  </body>
+</html>

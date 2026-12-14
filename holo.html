@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Murmur Holo</title>
+  </head>
+  <body>
+    <div class="holo" id="holo" data-mode="desk">
+      <header class="hbar" data-tauri-drag-region>
+        <div class="hlogo" data-tauri-drag-region><i></i>MURMUR <span>// HOLO</span></div>
+        <nav class="htabs" role="tablist" aria-label="Holo modes">
+          <button role="tab" data-tab="desk">HOLO DESK</button>
+          <button role="tab" data-tab="face">FACE ID</button>
+          <button role="tab" data-tab="radar">NETWORK RADAR</button>
+        </nav>
+        <div class="hright" data-tauri-drag-region>
+          <span id="clock" class="hclock"></span>
+          <button class="hbtn" id="fs" aria-label="Full screen" title="Full screen (F11)">⤢</button>
+          <button class="hbtn close" id="close" aria-label="Close" title="Close (Esc)">✕</button>
+        </div>
+      </header>
+      <main class="stage" id="stage">
+        <video id="cam" playsinline muted></video>
+        <canvas id="three" class="layer"></canvas>
+        <canvas id="overlay" class="layer"></canvas>
+        <canvas id="radar" class="layer radar-canvas"></canvas>
+        <div class="grid-fx" aria-hidden="true"></div>
+        <div class="corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <aside class="panel left" id="left"></aside>
+        <aside class="panel right" id="right"></aside>
+        <div class="banner" id="banner" aria-live="polite"></div>
+        <div class="guide" id="guide"></div>
+      </main>
+    </div>
+    <script type="module" src="/src/holo.ts"></script>
+  </body>
+</html>

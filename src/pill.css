@@ -1,0 +1,22 @@
+@import "./notch.css";
+:root { --font: "Segoe UI Variable Display", "Segoe UI Variable Text", -apple-system, "Segoe UI", system-ui, sans-serif; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; background: transparent; overflow: hidden; }
+body { font-family: var(--font); -webkit-font-smoothing: antialiased; user-select: none; }
+.pill-inner { gap: 12px; min-height: 46px; padding: 6px 24px 8px 18px; max-width: 380px; }
+canvas { width: 60px; height: 24px; flex: none; }
+.pill-icon { display: none; width: 24px; height: 24px; border-radius: 50%; place-items: center; flex: none; }
+.pill-icon svg { width: 14px; height: 14px; }
+.pill-text { display: flex; flex-direction: column; line-height: 1.2; min-width: 0; }
+#label { font-weight: 600; font-size: 14px; letter-spacing: -.01em; white-space: nowrap; }
+#detail { color: #8f9bb3; font-size: 11.5px; margin-top: 1px; max-width: 300px; }
+#detail:empty { display: none; }
+[data-state=thinking] canvas, [data-state=done] canvas, [data-state=action] canvas, [data-state=error] canvas, [data-state=empty] canvas { display: none; }
+[data-state=thinking] .pill-icon, [data-state=done] .pill-icon, [data-state=action] .pill-icon, [data-state=error] .pill-icon, [data-state=empty] .pill-icon { display: grid; }
+[data-state=thinking] .pill-icon { border: 2.5px solid rgba(255, 255, 255, .16); border-top-color: #5cb0ff; animation: spin .8s linear infinite; }
+[data-state=done] .pill-icon { background: #1fbf8f; animation: pop .45s cubic-bezier(.22, 1, .36, 1); }
+[data-state=action] .pill-icon { background: linear-gradient(135deg, #5cb0ff, #7c5cff); animation: pop .45s cubic-bezier(.22, 1, .36, 1); }
+[data-state=error] .pill-icon { background: #e5484d; }
+[data-state=empty] .pill-icon { background: rgba(255, 255, 255, .16); }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes pop { from { transform: scale(.4); } }

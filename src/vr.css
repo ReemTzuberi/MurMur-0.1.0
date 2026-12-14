@@ -1,0 +1,22 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; background: #01040a; color: #e9f8ff; font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; overflow: hidden; }
+#scene { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
+.gate { position: fixed; left: 50%; top: 50%; transform: translate(-50%, -50%); width: min(560px, 92vw); padding: 34px 36px; border-radius: 14px;
+  background: rgba(3, 10, 20, .86); border: 1px solid rgba(90, 216, 255, .35); box-shadow: 0 0 60px rgba(90, 216, 255, .12); }
+.in-vr .gate { display: none; }
+.brand { display: flex; align-items: center; gap: 10px; font: 600 13px Consolas, monospace; letter-spacing: .3em; color: #5ad8ff; }
+.brand i { width: 12px; height: 12px; border-radius: 50%; border: 2px solid #5ad8ff; box-shadow: 0 0 10px #5ad8ff; }
+.brand span { color: rgba(90, 216, 255, .55); }
+h1 { font-size: 30px; line-height: 1.15; margin: 18px 0 8px; letter-spacing: -.01em; }
+.lead { color: rgba(233, 248, 255, .75); margin-bottom: 22px; }
+label { display: block; font: 600 12px Consolas, monospace; letter-spacing: .15em; color: rgba(90, 216, 255, .8); margin-bottom: 8px; text-transform: uppercase; }
+.row { display: flex; gap: 10px; }
+input { flex: 1; min-width: 0; font: 600 26px Consolas, monospace; letter-spacing: .35em; text-transform: uppercase; padding: 10px 14px; border-radius: 8px; border: 1px solid rgba(90, 216, 255, .45); background: rgba(90, 216, 255, .06); color: #fff; }
+input:focus { outline: 2px solid #5ad8ff; outline-offset: 2px; }
+button { font: 600 14px Consolas, monospace; letter-spacing: .2em; border-radius: 8px; border: 1px solid #5ad8ff; background: rgba(90, 216, 255, .14); color: #e9f8ff; padding: 0 18px; cursor: pointer; }
+button:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.status { min-height: 24px; margin: 10px 0 14px; font-size: 14px; color: rgba(233, 248, 255, .8); }
+.enter { width: 100%; height: 64px; font-size: 20px; background: linear-gradient(180deg, rgba(90, 216, 255, .4), rgba(90, 216, 255, .15)); box-shadow: 0 0 30px rgba(90, 216, 255, .3); }
+.enter:disabled { opacity: .35; cursor: default; box-shadow: none; }
+.how { list-style: none; margin-top: 20px; display: grid; gap: 6px; font-size: 14px; color: rgba(233, 248, 255, .78); }
+.how b { color: #fff; font-weight: 600; }
