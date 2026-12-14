@@ -1,5 +1,3 @@
-# MurMur-0.1.0
-MurMur Local first Windows voice assistant built with Tauri and Rust. Hold-to-talk dictation, a wake-phrase assistant, vision, a 3D workshop and a live world globe with VR. Whisper and Ollama run on your PC, so nothing is uploaded.
 # Murmur
 
 A Windows desktop voice app that runs entirely on your own PC. It started as a hold-to-talk dictation tool and has grown into a local voice assistant ("Jarvis") with vision, a 3D workspace, live world data and a VR globe. Speech recognition and AI both run locally (Whisper and Ollama), so nothing is uploaded.
